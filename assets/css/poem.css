@@ -1,0 +1,148 @@
+.poem-wrap {
+    max-width: 900px;
+}
+
+.poem-hero {
+    background-color: var(--c-yellow);
+    border: 4px solid var(--c-black);
+    box-shadow: 10px 10px 0px var(--c-black);
+    padding: 40px 20px;
+    text-align: center;
+    margin-bottom: 50px;
+    border-radius: 8px;
+}
+
+.poem-hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.poem-sub {
+    font-size: 1.2rem;
+    font-weight: 700;
+    background: var(--c-white);
+    display: inline-block;
+    padding: 8px 20px;
+    border: 3px solid var(--c-black);
+    border-radius: 20px;
+}
+
+.sec-title {
+    background-color: var(--c-green);
+    font-size: 1.7rem;
+    font-weight: 700;
+    padding: 10px 20px;
+    border: 4px solid var(--c-black);
+    box-shadow: 6px 6px 0px var(--c-black);
+    display: inline-block;
+    margin: 36px 0 18px 0;
+    border-radius: 4px;
+    transform: rotate(-1deg);
+}
+
+.card {
+    background-color: var(--c-white);
+    border: 4px solid var(--c-black);
+    box-shadow: 6px 6px 0px var(--c-black);
+    margin-bottom: 22px;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 10px 10px 0px var(--c-black);
+}
+
+.ar {
+    font-family: 'Lateef', serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 2.4;
+    text-align: right;
+    direction: rtl;
+    color: var(--c-black);
+    margin-bottom: 14px;
+    border-bottom: 2px dashed #999;
+    padding-bottom: 10px;
+    letter-spacing: 0.4px;
+}
+
+.bn {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--c-black);
+}
+
+.cm {
+    margin-top: 10px;
+    font-size: 1.05rem;
+    background-color: var(--c-pink);
+    display: inline-block;
+    padding: 6px 12px;
+    border: 2px solid var(--c-black);
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.card:nth-child(even) .cm { background-color: var(--c-yellow); }
+.card:nth-child(3n) .cm { background-color: var(--c-green); }
+
+.notes-panel ol {
+    padding-left: 22px;
+}
+
+.notes-panel li {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .poem-hero {
+        padding: 28px 14px;
+        margin-bottom: 30px;
+        box-shadow: 6px 6px 0 var(--c-black);
+    }
+
+    .poem-hero h1 {
+        font-size: 2rem;
+    }
+
+    .poem-sub {
+        font-size: 1rem;
+        padding: 6px 14px;
+    }
+
+    .sec-title {
+        font-size: 1.3rem;
+        padding: 8px 14px;
+        box-shadow: 5px 5px 0 var(--c-black);
+    }
+
+    .card {
+        padding: 15px;
+        box-shadow: 5px 5px 0 var(--c-black);
+    }
+
+    .ar {
+        font-size: 1.8rem;
+        line-height: 2.1;
+    }
+
+    .bn {
+        font-size: 1.05rem;
+    }
+
+    .cm {
+        font-size: 0.95rem;
+    }
+
+    .notes-panel li {
+        font-size: 0.98rem;
+    }
+}
